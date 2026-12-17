@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine Learning models
+*.pkl
+*.joblib
+
+# Generated datasets
+backend/data/processed/
+
+# Logs
+*.log
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Build files
+dist/
+build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

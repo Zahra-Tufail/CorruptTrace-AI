@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pandas
+numpy
+scikit-learn
+joblib
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
+python-dotenv
+email-validator
